@@ -1,0 +1,90 @@
+{
+  "ringkasan": {
+    "totalKK": 133,
+    "totalJiwa": 376,
+    "lakiLaki": 176,
+    "perempuan": 183
+  },
+  "perRT": [
+    {
+      "label": "RT 01",
+      "jumlah": 112
+    },
+    {
+      "label": "RT 02",
+      "jumlah": 118
+    },
+    {
+      "label": "RT 03",
+      "jumlah": 129
+    }
+  ],
+  "perUsia": [
+    {
+      "label": "0-14 th",
+      "jumlah": 56
+    },
+    {
+      "label": "15-24 th",
+      "jumlah": 43
+    },
+    {
+      "label": "25-54 th",
+      "jumlah": 146
+    },
+    {
+      "label": "55-64 th",
+      "jumlah": 62
+    },
+    {
+      "label": "65+ th",
+      "jumlah": 52
+    }
+  ],
+  "perPekerjaan": [
+    {
+      "label": "Petani/Pekebun",
+      "jumlah": 76
+    },
+    {
+      "label": "Pelajar/Mahasiswa",
+      "jumlah": 73
+    },
+    {
+      "label": "Karyawan Swasta",
+      "jumlah": 46
+    },
+    {
+      "label": "Tidak/Belum Bekerja",
+      "jumlah": 44
+    },
+    {
+      "label": "IRT",
+      "jumlah": 35
+    },
+    {
+      "label": "Pedagang",
+      "jumlah": 24
+    },
+    {
+      "label": "Buruh",
+      "jumlah": 17
+    },
+    {
+      "label": "PNS/Guru/TNI",
+      "jumlah": 13
+    },
+    {
+      "label": "Jasa & Konstruksi",
+      "jumlah": 12
+    },
+    {
+      "label": "Lainnya",
+      "jumlah": 10
+    },
+    {
+      "label": "Wiraswasta",
+      "jumlah": 9
+    }
+  ]
+}

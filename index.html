@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dusun Jetis — Desa Bligo, Ngluwar, Magelang</title>
+  <meta name="description"
+    content="Website profil resmi Dusun Jetis, Desa Bligo, Kecamatan Ngluwar, Kabupaten Magelang. UMKM, hasil pertanian, dan data kependudukan.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- AOS Animation -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+  <!-- Lightbox2 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css">
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="#home">
+        <img src="assets/logo.png" alt="Logo Dusun Jetis" class="brand-logo" onerror="this.style.display='none'">
+        Dusun Jetis
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+        aria-label="Buka menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#profil">Profil Dusun</a></li>
+          <li class="nav-item"><a class="nav-link" href="#umkm">UMKM</a></li>
+          <li class="nav-item"><a class="nav-link" href="#komoditas">Komoditas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#penduduk">Data Penduduk</a></li>
+          <li class="nav-item"><a class="nav-link" href="#peta">Peta Wilayah</a></li>
+          <li class="nav-item"><a class="nav-link" href="#galeri">Galeri</a></li>
+          <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <header class="hero d-flex align-items-center" id="home"
+    style="background-image: linear-gradient(180deg, rgba(122, 79, 33, 0.35), rgba(33,37,41,0.75)), url('assets/hero.jpg');">
+    <div class="container text-center text-white" data-aos="fade-up">
+      <img src="assets/logo.png" alt="Logo Dusun Jetis" class="hero-logo mb-4" onerror="this.style.display='none'">
+      <p class="hero-eyebrow">Desa Bligo &middot; Kecamatan Ngluwar &middot; Kabupaten Magelang</p>
+      <h1 class="hero-title">Dusun Jetis</h1>
+      <div class="hero-buttons">
+        <a href="#profil" class="btn btn-primary-custom">Profil Dusun</a>
+        <a href="#kontak" class="btn btn-outline-custom">Hubungi Kami</a>
+      </div>
+    </div>
+    <a href="#profil" class="scroll-indicator" aria-label="Scroll ke bawah">
+      <i class="bi bi-chevron-down"></i>
+    </a>
+  </header>
+
+  <!-- ========== PROFIL DUSUN (intro) ========== -->
+  <section class="section" id="profil">
+    <div class="container">
+      <div class="section-head text-center" data-aos="fade-up">
+        <span class="eyebrow-badge">Profil Dusun</span>
+        <h2>Mengenal Dusun Jetis</h2>
+      </div>
+
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6" data-aos="fade-right">
+          <p class="lead">
+            Dusun Jetis merupakan salah satu dusun di Desa Bligo, Kecamatan Ngluwar,
+            Kabupaten Magelang, Jawa Tengah, yang terbagi menjadi 3 RT di bawah naungan
+            RW 01.
+          </p>
+          <p>
+            Sebagian besar warga menggantungkan hidup dari sektor pertanian&mdash;padi,
+            jagung, dan tembakau menjadi komoditas utama&mdash;yang berdampingan dengan
+            geliat UMKM rumahan seperti keripik tempe dan telur asin. Suasana dusun yang
+            asri dengan hamparan sawah dan permukiman warga yang guyub menjadikan Jetis
+            sebagai potret khas kehidupan pedesaan Magelang.
+          </p>
+
+          <div class="row g-3 mt-3">
+            <div class="col-4">
+              <div class="mini-stat text-center">
+                <div class="mini-stat-number" id="statKKProfil">0</div>
+                <div class="mini-stat-label">Kepala Keluarga</div>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="mini-stat text-center">
+                <div class="mini-stat-number" id="statJiwaProfil">0</div>
+                <div class="mini-stat-label">Jiwa</div>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="mini-stat text-center">
+                <div class="mini-stat-number">3</div>
+                <div class="mini-stat-label">RT (RW 01)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6" data-aos="fade-left">
+          <img src="img/gapura-dusun.jpg" alt="Gapura Dusun Jetis" class="img-fluid rounded-4 shadow"
+            onerror="this.src='https://placehold.co/700x500/6F4E37/FFFFFF?text=Gapura+Dusun+Jetis'">
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== UMKM ========== -->
+  <section class="section section-alt" id="umkm">
+    <div class="container">
+      <div class="section-head text-center" data-aos=" fade-up">
+        <span class="eyebrow-badge">UMKM Dusun</span>
+        <h2>Dari Dapur Warga, Untuk Dusun</h2>
+      </div>
+
+      <div class="row g-4">
+        <!-- UMKM 1 -->
+        <div class="col-md-6" data-aos="zoom-in">
+          <div class="card umkm-card h-100">
+            <img src="img/keripik-tempe.jpg" class="card-img-top" alt="Keripik Tempe Bu Sarmi"
+              onerror="this.src='https://placehold.co/600x400/6F4E37/FFFFFF?text=Keripik+Tempe'">
+            <div class="card-body">
+              <span class="badge-tag">Olahan Kedelai</span>
+              <h3 class="card-title">Keripik Tempe Pak Istanto</h3>
+              <p class="card-text">Produksi rumahan dengan bahan baku kedelai lokal, diolah renyah tanpa bahan pengawet.
+              </p>
+              <a href="https://wa.me/6288224143377?text=Halo%20Pak%20Istanto%2C%20saya%20tertarik%20dengan%20produk%20Keripik%20Tempe"
+                target="_blank" rel="noopener" class="btn btn-whatsapp">
+                <i class="bi bi-whatsapp"></i> Hubungi via WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- UMKM 2 -->
+        <div class="col-md-6" data-aos="zoom-in" data-aos-delay="100">
+          <div class="card umkm-card h-100">
+            <img src="img/telur-asin.jpg" class="card-img-top" alt="Telur Asin Pak Wito"
+              onerror="this.src='https://placehold.co/600x400/A9825C/FFFFFF?text=Telur+Asin'">
+            <div class="card-body">
+              <span class="badge-tag">Olahan Telur</span>
+              <h3 class="card-title">Telur Asin Mbak Intan</h3>
+              <p class="card-text">Telur asin rebus &amp; bakar dengan proses perendaman garam
+                , menghasilkan rasa gurih khas.</p>
+              <a href="https://wa.me/628164278522?text=Halo%20Mbak%20Intan%2C%20saya%20tertarik%20dengan%20produk%20Telur%20Asin"
+                target="_blank" rel="noopener" class="btn btn-whatsapp">
+                <i class="bi bi-whatsapp"></i> Hubungi via WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== KOMODITAS ========== -->
+  <section class="section" id="komoditas">
+    <div class="container">
+      <div class="section-head text-center" data-aos="fade-up">
+        <span class="eyebrow-badge">Hasil Pertanian</span>
+        <h2>Komoditas Musiman Dusun Jetis</h2>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4" data-aos="fade-left">
+          <div class="card komoditas-card h-100">
+            <img src="img/padi.jpg" class="card-img-top" alt="Padi"
+              onerror="this.src='https://placehold.co/500x350/6F4E37/FFFFFF?text=Padi'">
+            <div class="card-body">
+              <h3 class="card-title">Padi</h3>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-left" data-aos-delay="100">
+          <div class="card komoditas-card h-100">
+            <img src="img/jagung.jpg" class="card-img-top" alt="Jagung"
+              onerror="this.src='https://placehold.co/500x350/D8C3A5/2B221C?text=Jagung'">
+            <div class="card-body">
+              <h3 class="card-title">Jagung</h3>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-left" data-aos-delay="200">
+          <div class="card komoditas-card h-100">
+            <img src="img/tembakau.jpg" class="card-img-top" alt="Tembakau"
+              onerror="this.src='https://placehold.co/500x350/6F4E37/FFFFFF?text=Tembakau'">
+            <div class="card-body">
+              <h3 class="card-title">Tembakau</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DATA PENDUDUK ========== -->
+  <section class="section section-alt" id="penduduk">
+    <div class="container">
+      <div class="section-head text-center" data-aos="fade-up">
+        <span class="eyebrow-badge">Data Penduduk</span>
+        <h2>Statistik Kependudukan</h2>
+        <p></p>
+      </div>
+
+      <!-- Summary cards -->
+      <div class="row g-3 mb-5" id="summaryCards" data-aos="fade-up">
+        <div class="col-6 col-md-3">
+          <div class="stat-card">
+            <div class="stat-num" id="statKK">0</div>
+            <div class="stat-label">Jumlah KK</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-card">
+            <div class="stat-num" id="statJiwa">0</div>
+            <div class="stat-label">Jumlah Jiwa</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-card">
+            <div class="stat-num" id="statLaki">0</div>
+            <div class="stat-label">Laki-laki</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-card">
+            <div class="stat-num" id="statPerempuan">0</div>
+            <div class="stat-label">Perempuan</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Charts -->
+      <div class="row g-4">
+        <div class="col-lg-7" data-aos="fade-up">
+          <div class="chart-panel">
+            <h3 class="chart-title">Jumlah Jiwa per RT</h3>
+            <canvas id="chartRT" height="260"></canvas>
+          </div>
+        </div>
+        <div class="col-lg-5" data-aos="fade-up" data-aos-delay="100">
+          <div class="chart-panel">
+            <h3 class="chart-title">Komposisi Pekerjaan</h3>
+            <canvas id="chartPekerjaan" height="260"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PETA WILAYAH ========== -->
+  <section class="section section-alt" id="peta">
+    <div class="container">
+      <div class="section-head text-center" data-aos="fade-up">
+        <span class="eyebrow-badge">Peta Administrasi</span>
+        <h2>Batas Wilayah &amp; Rumah Perangkat</h2>
+        <p>Peta interaktif batas RT 01–03 beserta lokasi rumah ketua RT/RW. </p>
+      </div>
+
+      <div class="chart-panel p-0 overflow-hidden" data-aos="zoom-in">
+        <div id="peta-map" class="map-container"></div>
+        <div class="map-legend">
+          <span><span class="dot" style="background:#6F4E37;"></span>Batas RT 01</span>
+          <span><span class="dot" style="background:#A9825C;"></span>Batas RT 02</span>
+          <span><span class="dot" style="background:#4A3226;"></span>Batas RT 03</span>
+          <span><span class="dot" style="background:#2B221C;"></span>Rumah Perangkat Dusun</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALERI ========== -->
+  <section class="section" id="galeri">
+    <div class="container">
+      <div class="section-head text-center" data-aos="fade-up">
+        <span class="eyebrow-badge">Galeri</span>
+        <h2>Wajah Dusun Jetis</h2>
+        <p>Klik salah satu foto untuk melihat lebih baik.</p>
+      </div>
+
+      <div class="row g-3" data-aos="zoom-in">
+        <div class="col-6 col-md-4">
+          <a href="img/gapura-dusun.jpg" data-lightbox="galeri-dusun" data-title="Gapura selamat datang Dusun Jetis"
+            class="gallery-item">
+            <img src="img/gapura-dusun.jpg" alt="Gapura Dusun Jetis"
+              onerror="this.src='https://placehold.co/500x400/6F4E37/FFFFFF?text=Gapura+Dusun'">
+          </a>
+        </div>
+        <div class="col-6 col-md-4">
+          <a href="img/tugu-dusun.jpg" data-lightbox="galeri-dusun" data-title="Tugu penanda Dusun Jetis"
+            class="gallery-item">
+            <img src="img/tugu-dusun.jpg" alt="Tugu Dusun Jetis"
+              onerror="this.src='https://placehold.co/500x400/A9825C/FFFFFF?text=Tugu+Dusun'">
+          </a>
+        </div>
+        <div class="col-6 col-md-4">
+          <a href="img/sawah.jpg" data-lightbox="galeri-dusun" data-title="Hamparan sawah Dusun Jetis"
+            class="gallery-item">
+            <img src="img/sawah.jpg" alt="Hamparan sawah"
+              onerror="this.src='https://placehold.co/500x400/D8C3A5/2B221C?text=Sawah'">
+          </a>
+        </div>
+        <div class="col-6 col-md-4">
+          <a href="img/jalan-dusun.jpg" data-lightbox="galeri-dusun" data-title="Jalan utama Dusun Jetis"
+            class="gallery-item">
+            <img src="img/jalan-dusun.jpg" alt="Jalan Dusun Jetis"
+              onerror="this.src='https://placehold.co/500x400/6F4E37/FFFFFF?text=Jalan+Dusun'">
+          </a>
+        </div>
+        <div class="col-6 col-md-4">
+          <a href="img/warung-sarapan.jpg" data-lightbox="galeri-dusun" data-title="Warung sarapan warga Dusun Jetis"
+            class="gallery-item">
+            <img src="img/warung-sarapan.jpg" alt="Warung sarapan warga"
+              onerror="this.src='https://placehold.co/500x400/A9825C/FFFFFF?text=Warung+Warga'">
+          </a>
+        </div>
+        <div class="col-6 col-md-4">
+          <a href="img/dusun-1.jpg" data-lightbox="galeri-dusun" data-title="Suasana Dusun Jetis" class="gallery-item">
+            <img src="img/dusun-1.jpg" alt="Suasana Dusun Jetis"
+              onerror="this.src='https://placehold.co/500x400/D8C3A5/2B221C?text=Suasana+Dusun'">
+          </a>
+        </div>
+        <div class="col-6 col-md-4">
+          <a href="img/dusun-2.jpg" data-lightbox="galeri-dusun" data-title="Dokumentasi Dusun Jetis"
+            class="gallery-item">
+            <img src="img/dusun-2.jpg" alt="Dokumentasi Dusun Jetis"
+              onerror="this.src='https://placehold.co/500x400/6F4E37/FFFFFF?text=Dusun+Jetis'">
+          </a>
+        </div>
+        <div class="col-6 col-md-4">
+          <a href="img/dusun-3.jpg" data-lightbox="galeri-dusun" data-title="Dokumentasi Dusun Jetis"
+            class="gallery-item">
+            <img src="img/dusun-3.jpg" alt="Dokumentasi Dusun Jetis"
+              onerror="this.src='https://placehold.co/500x400/A9825C/FFFFFF?text=Dusun+Jetis'">
+          </a>
+        </div>
+        <div class="col-6 col-md-4">
+          <a href="img/dusun-4.jpg" data-lightbox="galeri-dusun" data-title="View Sawah Dusun" class="gallery-item">
+            <img src="img/dusun-4.jpg" alt="View Sawah Dusun" onerror="this.src='https://placehold.co/500x400/6F4E37/FFFFFF?text=View+Dusun'">
+          </a>
+        </div>
+        <div class="col-6 col-md-4">
+          <a href="img/gang-dusun.jpg" data-lightbox="galeri-dusun" data-title="Suasana permukiman Dusun Jetis" class="gallery-item">
+            <img src="img/gang-dusun.jpg" alt="Suasana permukiman Dusun Jetis" onerror="this.src='https://placehold.co/500x400/A9825C/FFFFFF?text=Permukiman+Dusun'">
+          </a>
+        </div>
+        <div class="col-6 col-md-4">
+          <a href="img/mushola-rt3.jpg" data-lightbox="galeri-dusun" data-title="Mushola RT 03" class="gallery-item">
+            <img src="img/mushola-rt3.jpg" alt="Mushola RT 03" onerror="this.src='https://placehold.co/500x400/D8C3A5/2B221C?text=Mushola+RT+03'">
+          </a>
+        </div>
+        <div class="col-6 col-md-4">
+          <a href="img/jalan-rt2-rt3.jpg" data-lightbox="galeri-dusun" data-title="Jalan setapak menuju RT 02–RT 03" class="gallery-item">
+            <img src="img/jalan-rt2-rt3.jpg" alt="Jalan setapak menuju RT 02-RT 03" onerror="this.src='https://placehold.co/500x400/6F4E37/FFFFFF?text=Jalan+RT+02-03'">
+          </a>
+        </div>
+        <div class="col-6 col-md-4">
+          <a href="img/mushola-rt2.jpeg" data-lightbox="galeri-dusun" data-title="Mushola RT 02" class="gallery-item">
+            <img src="img/mushola-rt2.jpeg" alt="Mushola RT 02" onerror="this.src='https://placehold.co/500x400/A9825C/FFFFFF?text=Mushola+RT+02'">
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER / KONTAK ========== -->
+  <footer class="footer" id="kontak">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h4 class="footer-brand"><img src="assets/logo.png" alt="Logo" class="footer-logo"
+              onerror="this.style.display='none'"> Dusun Jetis</h4>
+          <p>Desa Bligo, Kecamatan Ngluwar, Kabupaten Magelang, Jawa Tengah.</p>
+        </div>
+        <div class="col-md-4">
+          <h5>Kontak</h5>
+          <p><i class="bi bi-telephone"></i> +62 857-2850-2272 (Ketua RW 01 )</p>
+        </div>
+        <div class="col-md-4">
+          <h5>Tautan</h5>
+          <p><a href="#profil">Profil Dusun</a></p>
+          <p><a href="#penduduk">Data Penduduk</a></p>
+          <p><a href="#galeri">Galeri</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Dusun Jetis — KKN.UPNYK.84.116
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <!-- Lightbox2 (butuh jQuery versi minimal, disertakan sendiri oleh Lightbox2) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox-plus-jquery.min.js"></script>
+  <!-- Leaflet -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+  <script src="js/chart-init.js"></script>
+  <script src="js/map-init.js"></script>
+</body>
+
+</html>
